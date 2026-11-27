@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "802451089245",
+    "project_id": "corso-applicazioni-mobili",
+    "storage_bucket": "corso-applicazioni-mobili.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802451089245:android:d824fb084fcf520d6a6ab4",
+        "android_client_info": {
+          "package_name": "com.assa.login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "802451089245-69qheahag6ujmpru8jlrv2blnifk8d7j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7jnqEcIOKdbFPpXviIMDiJgxBJMgiaT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "802451089245-69qheahag6ujmpru8jlrv2blnifk8d7j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
