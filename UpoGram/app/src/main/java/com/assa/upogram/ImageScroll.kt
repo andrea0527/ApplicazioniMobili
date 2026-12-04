@@ -11,7 +11,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import androidx.compose.foundation.background
 import androidx.compose.foundation.lazy.LazyColumn
@@ -30,7 +29,7 @@ import androidx.compose.ui.text.font.FontWeight
 
 @Composable
 fun ImageScroll(
-    navController: NavController,
+    //navController: NavController,
     modifier: Modifier = Modifier
 ) {
     val imageViewModel: ImageViewModel = viewModel()  //Inizialize ViewModel
