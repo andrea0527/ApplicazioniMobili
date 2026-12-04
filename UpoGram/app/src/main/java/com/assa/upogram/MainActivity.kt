@@ -21,7 +21,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            MyImagesApp()
+            UpoGramTheme {
+                MyImagesApp()
+            }
         }
     }
 }
@@ -32,5 +34,6 @@ fun MyImagesApp(){
     NavHost(navController = navController, startDestination = "displayImage") {
         composable("displayImage") { DisplayImageScreen(navController) }
         composable("addImage") { AddImageScreen(navController) }
+        composable("imageScroll") { ImageScroll(navController) }
     }
 }
